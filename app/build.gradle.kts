@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     id("com.google.dagger.hilt.android") version "2.59.2"
     id("com.google.devtools.ksp") version "2.2.10-2.0.2"
+    alias(libs.plugins.google.gms.google.services)
 }
 
 android {
@@ -44,6 +45,7 @@ android {
 dependencies {
 
     implementation("com.google.dagger:hilt-android:2.59.2")
+    implementation(libs.firebase.database)
     ksp("com.google.dagger:hilt-android-compiler:2.59.2")
 
     implementation("androidx.hilt:hilt-lifecycle-viewmodel-compose:1.3.0")
