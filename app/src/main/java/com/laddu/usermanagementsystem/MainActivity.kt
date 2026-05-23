@@ -38,8 +38,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             UserManagementSystemTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
+                    UsersListScreen(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }

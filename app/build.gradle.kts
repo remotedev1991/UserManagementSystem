@@ -43,6 +43,8 @@ android {
 }
 
 dependencies {
+    implementation("androidx.compose.material:material-icons-core-android:1.7.8")
+    implementation("androidx.compose.material:material-icons-extended-android:1.7.8")
 
     implementation("com.google.dagger:hilt-android:2.59.2")
     implementation(libs.firebase.database)
